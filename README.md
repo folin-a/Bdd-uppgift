@@ -2,20 +2,20 @@
 Inlämningsuppgift V.41 BDD-Testautomatisering.
 
 Featurefiler:
-cart.feature
-discount.feature
-login.feature
+cart.feature, 
+discount.feature, 
+login.feature, 
 orderhistory.feature
 
 Python-steps:
-cart_steps.py
-discount_steps.py
-login_steps.py
-orderhistory_steps.py
+cart_steps.py, 
+discount_steps.py, 
+login_steps.py, 
+orderhistory_steps.py, 
 
 Python-kod:
-cart.py - discount inkluderad i cart för strukturens skull.
-login.py
+cart.py - discount inkluderad i cart.py för strukturens skull, 
+login.py, 
 orderhistory.py
 
 Programmet består av simulering av en nätbokhandel med grundläggande funktionalitet.
